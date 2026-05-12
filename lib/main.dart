@@ -9,6 +9,7 @@ class BusniessCardApp
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       home: Scaffold(
         backgroundColor: Color(
           0xff2B475E,
@@ -114,15 +115,6 @@ class BusniessCardApp
                       0xff2B475E,
                     ),
                   ),
-                ),
-              ),
-            ),
-            Text(
-              '+(20) 1021652870',
-              style: TextStyle(
-                fontSize: 20,
-                color: Color(
-                  0xff2B475E,
                 ),
               ),
             ),
